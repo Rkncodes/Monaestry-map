@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* src/index.css */
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #fbc2eb, #a6c1ee); /* colorful background */
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #4f46e5;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 2rem;
+}
+
+main {
+  padding: 2rem;
+  text-align: center;
+  color: #333;
+}
+
+button {
+  background-color: #facc15;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background-color: #f59e0b;
+}
+/* Buttons hover effect (if not using Tailwind classes) */
+button, a.inline-flex {
+  transition: all 0.2s ease-in-out;
+}
+
+button:hover, a.inline-flex:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Cards shadow */
+div.card, .card-body {
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+div.card:hover, .card-body:hover {
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+ 
